@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.navbar{
+    background-color: rgb(14, 124, 179);
+    padding: 10px;
+    height: 50px;
+}
+.navbar a{
+    color: rgb(82, 185, 9);
+    text-decoration: none;
+    padding: 15px;
+    float: right;
+}
+.search{
+    height: 40px;
+    background-color: rgb(210, 30, 165);
+}
+.main{
+    height: 50px;
+    background-color: rgb(100, 237, 157);
+}
+.footer{
+    height: 90px;
+    background-color: rgb(42, 89, 165);
+}
